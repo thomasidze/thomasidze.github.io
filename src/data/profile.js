@@ -66,6 +66,18 @@ export const projects = [
     demoLabel: 'Скачать на itch.io',
   },
   {
+    title: 'The Last Harvest',
+    pinned: true,
+    year: '2026',
+    status: 'dev',
+    description:
+      'Фермер живёт на отдалённой ферме с женой и ребёнком. Каждое день он выполняет рутинные дела. Когда животные начинают вести себя странно, знакомый распорядок постепенно превращается в источник тревоги.',
+    tags: ['Godot 4', 'GDScript', '3D'],
+    image: null,
+    demo: '',
+    demoLabel: 'Скоро...',
+  },
+  {
     title: 'Deep Dive',
     pinned: true,
     year: '2026',
@@ -115,17 +127,5 @@ export const projects = [
     github: 'https://github.com/thomasidze/split-the-bill',
     demo: null,
     demoLabel: 'GitHub',
-  },
-  {
-    title: 'The Last Harvest',
-    pinned: true,
-    year: '2026',
-    status: 'dev',
-    description:
-      'Фермер живёт на отдалённой ферме с женой и ребёнком. Каждое день он выполняет рутинные дела. Когда животные начинают вести себя странно, знакомый распорядок постепенно превращается в источник тревоги.',
-    tags: ['Godot 4', 'GDScript', '3D'],
-    image: null,
-    demo: null,
-    demoLabel: 'Скоро...',
   },
 ]

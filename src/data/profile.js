@@ -91,6 +91,19 @@ export const projects = [
     demoLabel: 'Играть в Roblox',
   },
   {
+    title: 'FlipLedger',
+    pinned: true,
+    year: '2026',
+    status: 'live',
+    description:
+      'FlipLedger ведёт учёт перепродаж прямо в Telegram. Записывай закупки и расходы, отмечай продажи, а бот посчитает себестоимость, прибыль и сумму, которая пока лежит в непроданном товаре. Можно посмотреть историю сделок, собрать отчёт за нужный период и выгрузить его в CSV.',
+    tags: ['Python', 'aiogram', 'SQLite'],
+    image: '/projects/flipladger.jpg',
+    github: null,
+    demo: 'https://t.me/flipledger_bot',
+    demoLabel: 'Открыть в Telegram',
+  },
+  {
     title: 'Avito Parser',
     pinned: true,
     year: '2026',

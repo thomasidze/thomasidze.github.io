@@ -56,7 +56,7 @@ export const projects = [
     pinned: true,
     year: '2026',
     status: 'live',
-    version: 'v0.10.4',
+    version: 'v0.10.5',
     description:
       'Хоррор от первого лица про последнюю неделю полярной ночи на арктической метеостанции. Держишь генератор, передаёшь сводки по рации и стараешься не слушать ночной канал: на 4870 кГц кто-то знает твоё имя.',
     tags: ['Godot 4', 'GDScript', '3D'],
@@ -91,7 +91,7 @@ export const projects = [
     demoLabel: 'Играть в Roblox',
   },
   {
-    title: 'FlipLedger',
+    title: 'Flip Ledger',
     pinned: true,
     year: '2026',
     status: 'live',

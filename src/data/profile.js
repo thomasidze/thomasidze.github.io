@@ -98,7 +98,7 @@ export const projects = [
     description:
       'FlipLedger ведёт учёт перепродаж прямо в Telegram. Записывай закупки и расходы, отмечай продажи, а бот посчитает себестоимость, прибыль и сумму, которая пока лежит в непроданном товаре. Можно посмотреть историю сделок, собрать отчёт за нужный период и выгрузить его в CSV.',
     tags: ['Python', 'aiogram', 'SQLite'],
-    image: '/projects/flipladger.jpg',
+    image: '/projects/flipladger.png',
     github: null,
     demo: 'https://t.me/flipledger_bot',
     demoLabel: 'Открыть в Telegram',
